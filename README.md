@@ -1,6 +1,6 @@
-# codeweb-gate-testbed
+# codeweb-gate-testbed-two
 
-Fixture repository for validating the hosted **codeweb Teams** PR gate end to end.
+Second fixture repository (multi-repo/second-install coverage) for validating the hosted **codeweb Teams** PR gate end to end.
 
 The source under `src/` is seeded so that structural regressions are constructible:
 
