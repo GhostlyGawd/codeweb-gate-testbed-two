@@ -12,7 +12,7 @@ static int normalize_input(int value)
 
 int clamp_value(int value, int low, int high)
 {
-    int normalized = normalize_input(value);
+    int normalized = value < 0 ? -value : value;
     if (normalized < low) {
         return low;
     }
